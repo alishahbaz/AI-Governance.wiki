@@ -37,3 +37,5 @@ flowchart LR
   B --> C["Soft law and standards"]
   C --> D["Binding regulations"]
   D --> E["Penalties if violated"]
+
+
