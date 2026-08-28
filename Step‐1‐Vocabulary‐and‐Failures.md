@@ -1,5 +1,5 @@
 
-# Step 1: Understand the Vocabulary and What Happens When AI Goes Wrong
+### Step 1: Understand the Vocabulary and What Happens When AI Goes Wrong
 
 ## Goal
 
