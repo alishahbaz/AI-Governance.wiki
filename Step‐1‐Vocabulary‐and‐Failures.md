@@ -1,8 +1,6 @@
 
 ---
 
-# Page: `Step-1-Vocabulary-and-Failures`
-
 ```markdown
 # Step 1: Understand the Vocabulary and What Happens When AI Goes Wrong
 
