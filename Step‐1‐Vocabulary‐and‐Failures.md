@@ -1,13 +1,13 @@
 
-### Step 1: Understand the Vocabulary and What Happens When AI Goes Wrong
+## Step 1: Understand the Vocabulary and What Happens When AI Goes Wrong
 
-## Goal
+### Goal
 
 Learn the basic language of AI Governance and understand why guardrails are needed.
 
 ---
 
-## What is AI Governance?
+### What is AI Governance?
 
 AI Governance is an **overarching framework** for making responsible decisions about AI throughout its entire life cycle.
 
