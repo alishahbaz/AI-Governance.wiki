@@ -1,5 +1,7 @@
 # Foundations of AI Governance
 
+<a id="top"></a>
+
 ## What is AI Governance?
 
 **AI Governance** is the set of rules, processes, roles, and technical safeguards that help ensure AI systems are:
@@ -48,4 +50,26 @@ flowchart TD
   D --> E["Step 5: Navigate Global Regulations"]
   E --> F["Step 6: Study Change Management and Digital Literacy"]
   F --> G["Trustworthy AI"]
+```
 
+---
+
+## The 60-Second Summary
+
+1. **AI Governance** means managing AI through policies, processes, roles, and laws.
+2. AI risks can come from the **algorithm**, the **data**, or **bad actors**.
+3. Not all AI is equally risky. Some systems need light oversight; others need strict controls.
+4. Ethical AI should be designed early, not added later.
+5. Organizations need **Ethics Boards**, reviews, audits, and clear roles.
+6. Governments around the world are using different regulatory approaches.
+7. People must also develop **AI literacy** and healthy skepticism toward AI-generated content.
+
+---
+
+## How to Use This Wiki
+
+- Start with [[Step-1-Vocabulary-and-Failures]] if you are new to AI Governance.
+- Use [[Glossary]] when a term is unclear.
+- Use [[Case-Studies]] to understand real-world failures.
+- Use [[Quick-Reference]] for revision or interviews.
+- Use [[One-Page-Summary]] if you need a compact version.
