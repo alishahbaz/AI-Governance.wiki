@@ -1,4 +1,3 @@
-```
 # Foundations of AI Governance
 
 ## What is AI Governance?
